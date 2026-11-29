@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-29",
   "goal": 5000,
   "fuelPrice": 3.2,
   "litresPer100km": 8,
@@ -241,21 +241,6 @@
       "note": "2015, 1800W. Blade height stuck at full height. Has rip fence, mitre gauge, push stick, wheeled stand"
     },
     {
-      "id": "gearup-compressor",
-      "name": "GearUp 12V tyre compressor",
-      "status": "stock",
-      "listed": false,
-      "cost": 0,
-      "list": 40,
-      "accept": 30,
-      "worst": 20,
-      "own": true,
-      "boughtWeek": null,
-      "bought": null,
-      "trip": null,
-      "note": "Untested"
-    },
-    {
       "id": "dewalt-dw735",
       "name": "DeWalt DW735 thickness planer",
       "status": "sold",
@@ -361,15 +346,19 @@
     },
     {
       "id": "stanley-fatmax-bag",
-      "name": "Hand tool lot: 20oz hammer, spanners, ~25 screwdrivers, pliers, hex keys",
-      "status": "kept",
+      "name": "Tool lot: Milwaukee M18 FUEL drill, GearUp compressor, Stanley hand tools",
+      "status": "sold",
       "cost": 15,
       "own": false,
       "boughtWeek": 4,
       "bought": "2026-11-09",
       "trip": null,
       "paidFrom": "cash",
-      "note": "From the $15 Stanley FATMAX bag lot. Kept the bag and a few tools myself. Taken off sale for now, not decided whether to sell"
+      "note": "From the $15 Stanley FATMAX bag lot. Kept the bag and a few tools myself. Taken off sale for now, not decided whether to sell. Sold as a $1 reserve Trade Me auction lot (KP-2753353) with his own Milwaukee drill and GearUp compressor added at $0",
+      "sold": 57,
+      "soldWeek": 7,
+      "soldDate": "2026-11-29",
+      "paid": false
     },
     {
       "id": "ozito-vac-1",
@@ -738,9 +727,7 @@
       "note": "Won on Trade Me auction, 23 bids. Older Swiss-made green Bosch. Nearest new model (PEX 300 AE) is $109 at Mitre 10. Test it runs and check the pad. Pick-up"
     },
     {
-      "status": "stock",
-      "collected": true,
-      "listed": true,
+      "status": "sold",
       "own": false,
       "boughtWeek": 6,
       "bought": null,
@@ -751,15 +738,14 @@
       "id": "bissell-spotclean",
       "name": "Bissell SpotClean 36984 carpet cleaner",
       "cost": 20,
-      "list": 130,
-      "accept": 90,
-      "worst": 50,
-      "note": "$1 reserve Trade Me auction. $254-299 new (PriceSpy, Folders). Tested and working. Cost not confirmed"
+      "note": "$1 reserve Trade Me auction. $254-299 new (PriceSpy, Folders). Tested and working. Cost not confirmed",
+      "sold": 32,
+      "soldWeek": 7,
+      "soldDate": "2026-11-29",
+      "paid": false
     },
     {
-      "status": "stock",
-      "collected": true,
-      "listed": true,
+      "status": "sold",
       "own": false,
       "boughtWeek": 6,
       "bought": null,
@@ -770,10 +756,11 @@
       "id": "thrustmaster-hotas-t3pa",
       "name": "Thrustmaster T.Flight Hotas One joystick + T3PA pedals",
       "cost": 15,
-      "list": 160,
-      "accept": 100,
-      "worst": 50,
-      "note": "$1 reserve Trade Me auction. Joystick $199-229 new (PB Tech, Mighty Ape). Not tested. Cost not confirmed"
+      "note": "$1 reserve Trade Me auction. Joystick $199-229 new (PB Tech, Mighty Ape). Not tested. Cost not confirmed",
+      "sold": 10.5,
+      "soldWeek": 7,
+      "soldDate": "2026-11-29",
+      "paid": false
     }
   ],
   "repaid": [
