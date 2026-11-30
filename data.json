@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "goal": 5000,
   "fuelPrice": 3.2,
   "litresPer100km": 8,
@@ -331,18 +331,19 @@
     {
       "id": "ryobi-water-blaster",
       "name": "Ryobi RPW130SC water blaster 1885PSI + patio cleaner",
-      "status": "sold",
-      "sold": 60,
-      "paid": true,
-      "soldWeek": 4,
-      "soldDate": "2026-11-14",
+      "status": "stock",
       "cost": 15,
       "own": false,
       "boughtWeek": 4,
       "bought": "2026-11-07",
       "trip": null,
       "paidFrom": "cash",
-      "note": "Tested, works great. Pulses (motor kicks on/off) when trigger is released, likely a small leak or worn O-ring. Comes with patio cleaner, hose reel, 2 lances"
+      "note": "Tested, works great. Pulses (motor kicks on/off) when trigger is released, likely a small leak or worn O-ring. Comes with patio cleaner, hose reel, 2 lances. Sold for $60 on 14 Nov, returned 30 Nov because of the pulsing, $60 refunded. Check O-rings / trigger gun before relisting",
+      "collected": true,
+      "listed": false,
+      "list": 30,
+      "accept": 25,
+      "worst": 15
     },
     {
       "id": "stanley-fatmax-bag",
@@ -761,6 +762,22 @@
       "soldWeek": 7,
       "soldDate": "2026-11-29",
       "paid": false
+    },
+    {
+      "id": "workbench-tools-2",
+      "name": "Steel workbench with pegboard, parts bins and hand tools",
+      "status": "stock",
+      "collected": false,
+      "listed": false,
+      "cost": 50,
+      "list": 120,
+      "accept": 100,
+      "worst": 80,
+      "own": false,
+      "boughtWeek": 7,
+      "bought": "2026-11-30",
+      "trip": null,
+      "note": "Trade Me, offer accepted. Includes ~10 parts bins, Ajax organiser, 3 hand saws, hacksaw, rivet gun, crimper set, Tactix T-handle hex keys, Craftright shifters, corner clamps, screws. Pegboard bench last sold for $100. Prices are for bench + bins; tools could go as a separate lot ($30-40). Check frame and top, and whether it comes apart"
     }
   ],
   "repaid": [
