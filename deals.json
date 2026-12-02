@@ -1114,18 +1114,8 @@
       "id": "soldering-irons",
       "name": "Soldering irons",
       "rule": "Used · Auckland · Buy Now or offers · under $30",
-      "items": [
-        {
-          "title": "Ozito 48W variable-temp iron, boxed",
-          "url": "https://www.trademe.co.nz/a/marketplace/listing/6249222982",
-          "price": "$9.99",
-          "ptype": "Open to offers",
-          "location": "Auckland City",
-          "closes": "Wed 2 Dec",
-          "verdict": "good",
-          "note": "Closes today"
-        }
-      ]
+      "items": [],
+      "empty": "No soldering irons under $30 open right now."
     },
     {
       "id": "awnings",
