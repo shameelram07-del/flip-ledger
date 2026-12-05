@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-05",
   "goal": 5000,
   "fuelPrice": 3.2,
   "litresPer100km": 8,
@@ -38,10 +38,15 @@
       "n": 7,
       "label": "27 Nov–3 Dec",
       "start": "2026-11-27"
+    },
+    {
+      "n": 8,
+      "label": "4–10 Dec",
+      "start": "2026-12-04"
     }
   ],
   "estimate": {
-    "week": 7,
+    "week": 8,
     "fuel": 40
   },
   "items": [
@@ -769,7 +774,7 @@
       "status": "stock",
       "collected": false,
       "listed": false,
-      "cost": 50,
+      "cost": 50.99,
       "list": 120,
       "accept": 100,
       "worst": 80,
@@ -777,7 +782,55 @@
       "boughtWeek": 7,
       "bought": "2026-11-30",
       "trip": null,
-      "note": "Trade Me, offer accepted. Includes ~10 parts bins, Ajax organiser, 3 hand saws, hacksaw, rivet gun, crimper set, Tactix T-handle hex keys, Craftright shifters, corner clamps, screws. Pegboard bench last sold for $100. Prices are for bench + bins; tools could go as a separate lot ($30-40). Check frame and top, and whether it comes apart"
+      "note": "Trade Me, offer accepted. Includes ~10 parts bins, Ajax organiser, 3 hand saws, hacksaw, rivet gun, crimper set, Tactix T-handle hex keys, Craftright shifters, corner clamps, screws. Pegboard bench last sold for $100. Prices are for bench + bins; tools could go as a separate lot ($30-40). Check frame and top, and whether it comes apart. $0.99 Trade Me fee included"
+    },
+    {
+      "status": "stock",
+      "collected": false,
+      "listed": false,
+      "own": false,
+      "trip": null,
+      "id": "ryobi-mitre-stand",
+      "name": "Ryobi universal mitre saw stand",
+      "cost": 25.99,
+      "list": 100,
+      "accept": 80,
+      "worst": 60,
+      "boughtWeek": 7,
+      "bought": "2026-11-29",
+      "note": "Won on Trade Me, $25 + $0.99 fee, pick-up. $199 new at Bunnings NZ (AMS03G)"
+    },
+    {
+      "status": "stock",
+      "collected": false,
+      "listed": false,
+      "own": false,
+      "trip": null,
+      "id": "ryobi-water-blaster-2",
+      "name": "Ryobi 1800W water pressure cleaner",
+      "cost": 20,
+      "list": 70,
+      "accept": 60,
+      "worst": 45,
+      "boughtWeek": 5,
+      "bought": "2026-11-15",
+      "note": "Won on Trade Me, $20 paid. From Larry, 65 King St Waiuku (front house), left on back deck under the BBQ cover. No NZ new price found; last Ryobi water blaster sold for $60. Test for pulsing before listing"
+    },
+    {
+      "status": "stock",
+      "collected": false,
+      "listed": false,
+      "own": false,
+      "trip": null,
+      "id": "olympus-home-gym",
+      "name": "Olympus home gym (multi-station)",
+      "cost": 50,
+      "list": 200,
+      "accept": 150,
+      "worst": 100,
+      "boughtWeek": 8,
+      "bought": "2026-12-04",
+      "note": "Won on Trade Me, $50 still to pay at pick-up. Pawel, 155 Keri Vista Rise, Papakura, 12-2pm. Similar new multi-gyms $399-679 (Protrain, Harvey Norman). Bulky: needs dismantling to fit the Outlander"
     }
   ],
   "repaid": [
