@@ -786,7 +786,7 @@
     },
     {
       "status": "stock",
-      "collected": false,
+      "collected": true,
       "listed": false,
       "own": false,
       "trip": null,
