@@ -364,7 +364,7 @@
       "sold": 57,
       "soldWeek": 7,
       "soldDate": "2026-11-29",
-      "paid": false
+      "paid": true
     },
     {
       "id": "ozito-vac-1",
@@ -738,9 +738,6 @@
       "boughtWeek": 6,
       "bought": null,
       "trip": null,
-      "unconfirmed": [
-        "cost"
-      ],
       "id": "bissell-spotclean",
       "name": "Bissell SpotClean 36984 carpet cleaner",
       "cost": 20,
@@ -748,7 +745,7 @@
       "sold": 32,
       "soldWeek": 7,
       "soldDate": "2026-11-29",
-      "paid": false
+      "paid": true
     },
     {
       "status": "sold",
@@ -756,9 +753,6 @@
       "boughtWeek": 6,
       "bought": null,
       "trip": null,
-      "unconfirmed": [
-        "cost"
-      ],
       "id": "thrustmaster-hotas-t3pa",
       "name": "Thrustmaster T.Flight Hotas One joystick + T3PA pedals",
       "cost": 15,
@@ -766,7 +760,7 @@
       "sold": 10.5,
       "soldWeek": 7,
       "soldDate": "2026-11-29",
-      "paid": false
+      "paid": true
     },
     {
       "id": "workbench-tools-2",
