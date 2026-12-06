@@ -336,19 +336,14 @@
     {
       "id": "ryobi-water-blaster",
       "name": "Ryobi RPW130SC water blaster 1885PSI + patio cleaner",
-      "status": "stock",
+      "status": "kept",
       "cost": 15,
       "own": false,
       "boughtWeek": 4,
       "bought": "2026-11-07",
       "trip": null,
       "paidFrom": "cash",
-      "note": "Tested, works great. Pulses (motor kicks on/off) when trigger is released, likely a small leak or worn O-ring. Comes with patio cleaner, hose reel, 2 lances. Sold for $60 on 14 Nov, returned 30 Nov because of the pulsing, $60 refunded. Check O-rings / trigger gun before relisting",
-      "collected": true,
-      "listed": false,
-      "list": 30,
-      "accept": 25,
-      "worst": 15
+      "note": "Tested, works great. Pulses (motor kicks on/off) when trigger is released, likely a small leak or worn O-ring. Comes with patio cleaner, hose reel, 2 lances. Sold for $60 on 14 Nov, returned 30 Nov because of the pulsing, $60 refunded. Check O-rings / trigger gun before relisting. Taken off sale (pulsing fault) (6 Dec)"
     },
     {
       "id": "stanley-fatmax-bag",
@@ -432,19 +427,14 @@
     {
       "id": "stanley-fatmax-level",
       "name": "Stanley FatMax 600mm level",
-      "status": "stock",
-      "collected": true,
-      "listed": false,
+      "status": "kept",
       "cost": 5,
-      "list": 50,
-      "accept": 40,
-      "worst": 25,
       "own": false,
       "boughtWeek": 4,
       "bought": "2026-11-13",
       "trip": null,
       "paidFrom": "cash",
-      "note": "Trade Me KP-2628878. FatMax Xtreme, check Bunnings for new price. Collected. Not decided: might keep it or sell with the hand tool lot"
+      "note": "Trade Me KP-2628878. FatMax Xtreme, check Bunnings for new price. Collected. Not decided: might keep it or sell with the hand tool lot. Given to Dad (6 Dec)"
     },
     {
       "id": "ryobi-wet-dry-vac",
@@ -719,18 +709,13 @@
     {
       "id": "bosch-pex12ae",
       "name": "Bosch PEX 12 AE random orbital sander",
-      "status": "stock",
-      "collected": false,
-      "listed": false,
+      "status": "kept",
       "cost": 11.5,
-      "list": 40,
-      "accept": 35,
-      "worst": 25,
       "own": false,
       "boughtWeek": 6,
       "bought": "2026-11-21",
       "trip": null,
-      "note": "Won on Trade Me auction, 23 bids. Older Swiss-made green Bosch. Nearest new model (PEX 300 AE) is $109 at Mitre 10. Test it runs and check the pad. Pick-up"
+      "note": "Won on Trade Me auction, 23 bids. Older Swiss-made green Bosch. Nearest new model (PEX 300 AE) is $109 at Mitre 10. Test it runs and check the pad. Pick-up. Taken off sale (6 Dec)"
     },
     {
       "status": "sold",
@@ -785,20 +770,15 @@
       "note": "Trade Me, offer accepted. Includes ~10 parts bins, Ajax organiser, 3 hand saws, hacksaw, rivet gun, crimper set, Tactix T-handle hex keys, Craftright shifters, corner clamps, screws. Pegboard bench last sold for $100. Prices are for bench + bins; tools could go as a separate lot ($30-40). Check frame and top, and whether it comes apart. $0.99 Trade Me fee included"
     },
     {
-      "status": "stock",
-      "collected": true,
-      "listed": false,
+      "status": "kept",
       "own": false,
       "trip": 6,
       "id": "ryobi-mitre-stand",
       "name": "Ryobi universal mitre saw stand",
       "cost": 25.99,
-      "list": 100,
-      "accept": 80,
-      "worst": 60,
       "boughtWeek": 7,
       "bought": "2026-11-29",
-      "note": "Won on Trade Me, $25 + $0.99 fee, pick-up. $199 new at Bunnings NZ (AMS03G)"
+      "note": "Won on Trade Me, $25 + $0.99 fee, pick-up. $199 new at Bunnings NZ (AMS03G). Taken off sale for now (6 Dec)"
     },
     {
       "status": "stock",
