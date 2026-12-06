@@ -745,7 +745,10 @@
       "sold": 32,
       "soldWeek": 7,
       "soldDate": "2026-11-29",
-      "paid": true
+      "paid": true,
+      "unconfirmed": [
+        "cost"
+      ]
     },
     {
       "status": "sold",
@@ -760,7 +763,10 @@
       "sold": 10.5,
       "soldWeek": 7,
       "soldDate": "2026-11-29",
-      "paid": true
+      "paid": true,
+      "unconfirmed": [
+        "cost"
+      ]
     },
     {
       "id": "workbench-tools-2",
