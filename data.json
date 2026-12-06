@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "goal": 5000,
   "fuelPrice": 3.2,
   "litresPer100km": 8,
@@ -789,7 +789,7 @@
       "collected": true,
       "listed": false,
       "own": false,
-      "trip": null,
+      "trip": 6,
       "id": "ryobi-mitre-stand",
       "name": "Ryobi universal mitre saw stand",
       "cost": 25.99,
@@ -802,10 +802,10 @@
     },
     {
       "status": "stock",
-      "collected": false,
+      "collected": true,
       "listed": false,
       "own": false,
-      "trip": null,
+      "trip": 6,
       "id": "ryobi-water-blaster-2",
       "name": "Ryobi 1800W water pressure cleaner",
       "cost": 20,
@@ -821,7 +821,7 @@
       "collected": true,
       "listed": false,
       "own": false,
-      "trip": null,
+      "trip": 6,
       "id": "olympus-home-gym",
       "name": "Olympus home gym (multi-station)",
       "cost": 50,
@@ -891,6 +891,13 @@
       "km": 72,
       "fuel": 18,
       "label": "Trip 5"
+    },
+    {
+      "id": 6,
+      "week": 8,
+      "km": 110,
+      "fuel": 28,
+      "label": "Trip 6"
     }
   ]
 }
