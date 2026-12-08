@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "goal": 5000,
   "fuelPrice": 3.2,
   "litresPer100km": 8,
@@ -799,13 +799,13 @@
     {
       "status": "stock",
       "collected": true,
-      "listed": false,
+      "listed": true,
       "own": false,
       "trip": 6,
       "id": "olympus-home-gym",
       "name": "Olympus home gym (multi-station)",
       "cost": 50,
-      "list": 200,
+      "list": 170,
       "accept": 150,
       "worst": 100,
       "boughtWeek": 8,
