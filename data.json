@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "goal": 5000,
   "fuelPrice": 3.2,
   "litresPer100km": 8,
@@ -43,10 +43,15 @@
       "n": 8,
       "label": "4–10 Dec",
       "start": "2026-12-04"
+    },
+    {
+      "n": 9,
+      "label": "11–17 Dec",
+      "start": "2026-12-11"
     }
   ],
   "estimate": {
-    "week": 8,
+    "week": 9,
     "fuel": 40
   },
   "items": [
@@ -797,20 +802,19 @@
       "note": "Won on Trade Me, $20 paid. From Larry, 65 King St Waiuku (front house), left on back deck under the BBQ cover. No NZ new price found; last Ryobi water blaster sold for $60. Test for pulsing before listing"
     },
     {
-      "status": "stock",
-      "collected": true,
-      "listed": true,
+      "status": "sold",
       "own": false,
       "trip": 6,
       "id": "olympus-home-gym",
       "name": "Olympus home gym (multi-station)",
       "cost": 50,
-      "list": 170,
-      "accept": 150,
-      "worst": 100,
       "boughtWeek": 8,
       "bought": "2026-12-04",
-      "note": "Won on Trade Me, $50 paid at pick-up. Pawel, 155 Keri Vista Rise, Papakura, 12-2pm. Similar new multi-gyms $399-679 (Protrain, Harvey Norman). Bulky: needs dismantling to fit the Outlander"
+      "note": "Won on Trade Me, $50 paid at pick-up. Pawel, 155 Keri Vista Rise, Papakura, 12-2pm. Similar new multi-gyms $399-679 (Protrain, Harvey Norman). Bulky: needs dismantling to fit the Outlander",
+      "sold": 180,
+      "soldWeek": 9,
+      "soldDate": "2026-12-11",
+      "paid": false
     },
     {
       "id": "ryobi-rpw3200-petrol",
