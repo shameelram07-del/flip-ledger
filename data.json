@@ -771,7 +771,7 @@
       "own": false,
       "boughtWeek": 7,
       "bought": "2026-11-30",
-      "trip": null,
+      "trip": 7,
       "note": "Trade Me, offer accepted. Includes ~10 parts bins, Ajax organiser, 3 hand saws, hacksaw, rivet gun, crimper set, Tactix T-handle hex keys, Craftright shifters, corner clamps, screws. Pegboard bench last sold for $100. Prices are for bench + bins; tools could go as a separate lot ($30-40). Check frame and top, and whether it comes apart. $0.99 Trade Me fee included. Pick-up: 9 Maygrove Drive, Orewa (off Riverside Rd, past Orewa College)"
     },
     {
@@ -829,7 +829,7 @@
       "own": false,
       "boughtWeek": 8,
       "bought": "2026-12-06",
-      "trip": null,
+      "trip": 7,
       "note": "Trade Me, Castor Bay (North Shore). Must pick up by Sun 13 Dec (seller moving). No NZ new price found; closest petrol 3200psi (Full Boar) is $749 at Bunnings NZ. Check it starts, pressure steady, oil, no leaks"
     }
   ],
@@ -898,6 +898,13 @@
       "km": 110,
       "fuel": 28,
       "label": "Trip 6"
+    },
+    {
+      "id": 7,
+      "week": 9,
+      "km": 124,
+      "fuel": 32,
+      "label": "Trip 7"
     }
   ]
 }
