@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "goal": 5000,
   "fuelPrice": 3.2,
   "litresPer100km": 8,
@@ -867,18 +867,14 @@
     {
       "id": "wagner-flexio-585",
       "name": "Wagner Flexio 585 paint sprayer kit with case",
-      "status": "stock",
-      "collected": false,
-      "listed": false,
+      "status": "kept",
       "cost": 20,
-      "list": 120,
-      "accept": 100,
-      "worst": 80,
       "own": false,
       "boughtWeek": 9,
       "bought": "2026-12-13",
       "trip": null,
-      "note": "Won on Trade Me, $20 still to pay at pick-up. Case, 2 nozzles/cups, manual. 585 discontinued; Flexio 575 $235 / 590 kit $393 new at Bunnings NZ. Test it sprays"
+      "note": "Won on Trade Me, $20 still to pay at pick-up. Case, 2 nozzles/cups, manual. 585 discontinued; Flexio 575 $235 / 590 kit $393 new at Bunnings NZ. Test it sprays. His own, for painting the fence and house; paid from his own money",
+      "paidFrom": "own"
     },
     {
       "id": "ryobi-rco2300",
