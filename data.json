@@ -48,10 +48,15 @@
       "n": 9,
       "label": "11–17 Dec",
       "start": "2026-12-11"
+    },
+    {
+      "n": 10,
+      "label": "18–24 Dec",
+      "start": "2026-12-18"
     }
   ],
   "estimate": {
-    "week": 9,
+    "week": 10,
     "fuel": 40
   },
   "items": [
@@ -891,6 +896,38 @@
       "bought": "2026-12-17",
       "trip": null,
       "note": "Won on Trade Me, $40 + $0.99 fee, still to pay. Near new (used twice), 2021, original disc and wrench. Pick-up Henderson or Auckland Central. $279 new at Bunnings NZ. Last Ozito cut-off saw sold for $100"
+    },
+    {
+      "status": "stock",
+      "collected": false,
+      "listed": false,
+      "own": false,
+      "trip": null,
+      "id": "home-gym-2",
+      "name": "Home gym (white multi-station)",
+      "cost": 50.99,
+      "list": 150,
+      "accept": 120,
+      "worst": 90,
+      "boughtWeek": 10,
+      "bought": "2026-12-18",
+      "note": "Won on Trade Me KP-2908459, $50 + $0.99 fee. Similar new multi-gyms $399-679 (Harvey Norman). Last home gym (Olympus) sold for $180. Bulky: take tools to dismantle"
+    },
+    {
+      "status": "stock",
+      "collected": false,
+      "listed": false,
+      "own": false,
+      "trip": null,
+      "id": "ryobi-folding-bench-2",
+      "name": "Ryobi portable folding workbench",
+      "cost": 5,
+      "list": 40,
+      "accept": 30,
+      "worst": 25,
+      "boughtWeek": 9,
+      "bought": "2026-12-12",
+      "note": "Won on Trade Me KP-2860910 for $5. Last Ryobi folding workbench sold for $30"
     }
   ],
   "repaid": [
