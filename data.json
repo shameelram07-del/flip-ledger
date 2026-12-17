@@ -824,18 +824,14 @@
     {
       "id": "ryobi-rpw3200-petrol",
       "name": "Ryobi RPW3200 3200psi petrol water blaster",
-      "status": "stock",
-      "collected": true,
-      "listed": false,
+      "status": "kept",
       "cost": 150,
-      "list": 320,
-      "accept": 270,
-      "worst": 220,
       "own": false,
       "boughtWeek": 8,
       "bought": "2026-12-06",
       "trip": 7,
-      "note": "Trade Me, Castor Bay (North Shore). Must pick up by Sun 13 Dec (seller moving). No NZ new price found; closest petrol 3200psi (Full Boar) is $749 at Bunnings NZ. Check it starts, pressure steady, oil, no leaks"
+      "note": "Trade Me, Castor Bay (North Shore). Must pick up by Sun 13 Dec (seller moving). No NZ new price found; closest petrol 3200psi (Full Boar) is $749 at Bunnings NZ. Check it starts, pressure steady, oil, no leaks. Going to his dad, not a flip; not counted in the flipper",
+      "paidFrom": "own"
     },
     {
       "id": "dewalt-toughsystem-3",
