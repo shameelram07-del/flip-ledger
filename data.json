@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "goal": 5000,
   "fuelPrice": 3.2,
   "litresPer100km": 8,
@@ -274,14 +274,18 @@
     {
       "id": "ryobi-blower-vac",
       "name": "Ryobi 18V brushless blower vac (skin only)",
-      "status": "kept",
+      "status": "sold",
       "cost": 55,
       "own": false,
       "boughtWeek": 4,
       "bought": "2026-11-06",
       "trip": 3,
       "paidFrom": "cash",
-      "note": "Kept"
+      "note": "Kept",
+      "sold": 129,
+      "soldWeek": 10,
+      "soldDate": "2026-12-19",
+      "paid": false
     },
     {
       "id": "bd-18v-kit",
@@ -465,19 +469,18 @@
     {
       "id": "bosch-grl300hvg",
       "name": "Bosch GRL 300 HVG rotation laser set",
-      "status": "stock",
-      "collected": true,
-      "listed": false,
+      "status": "sold",
       "cost": 151.99,
-      "list": 300,
-      "accept": 250,
-      "worst": 200,
       "own": false,
       "boughtWeek": 4,
       "bought": "2026-11-13",
       "trip": null,
       "paidFrom": "cash",
-      "note": "Trade Me KP-2628960. $1,349 new at PlaceMakers. Needs new D batteries; test it spins, self-levels and the receiver beeps"
+      "note": "Trade Me KP-2628960. $1,349 new at PlaceMakers. Needs new D batteries; test it spins, self-levels and the receiver beeps",
+      "sold": 205,
+      "soldWeek": 10,
+      "soldDate": "2026-12-19",
+      "paid": false
     },
     {
       "id": "ox-level-600",
