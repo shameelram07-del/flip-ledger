@@ -915,6 +915,22 @@
       "soldWeek": 10,
       "soldDate": "2026-12-21",
       "paid": true
+    },
+    {
+      "id": "makita-mlt100",
+      "name": "Makita MLT100 table saw + stand",
+      "status": "stock",
+      "collected": false,
+      "listed": false,
+      "cost": 250,
+      "list": 480,
+      "accept": 420,
+      "worst": 350,
+      "own": false,
+      "boughtWeek": 10,
+      "bought": "2026-12-21",
+      "trip": null,
+      "note": "Trade Me Buy Now. Pick-up Torbay, Deep Creek Rd. $1,399 new with stand at Trade Tested; $1,169 + $365 stand at Mitre 10. Rust on stand wheel bracket. Check blade, riving knife, guard, fence, mitre gauge"
     }
   ],
   "repaid": [
