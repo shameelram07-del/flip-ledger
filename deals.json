@@ -1,5 +1,5 @@
 {
-  "updated": "Monday 21 December 2026, 3:08pm",
+  "updated": "Monday 21 December 2026, 4:08pm",
   "sections": [
     {
       "id": "table-saws",
@@ -7,34 +7,64 @@
       "rule": "Used · Auckland · Buy Now or offers",
       "items": [
         {
-          "title": "Tooline TS250 250mm table saw, 1500W",
+          "title": "Makita MLT100 table saw, 1 year old",
+          "url": "https://www.trademe.co.nz/a/marketplace/listing/6290926325",
+          "price": "$100",
+          "ptype": "Auction + offers",
+          "location": "Torbay",
+          "closes": "Fri 25 Dec",
+          "verdict": "good",
+          "note": "Buy Now $250. Works great, expandable ends. New about $600+."
+        },
+        {
+          "title": "DeWalt table saw, new motor, serviced",
+          "url": "https://www.trademe.co.nz/a/marketplace/listing/6286474218",
+          "price": "$100",
+          "ptype": "Auction + offers",
+          "location": "North Shore",
+          "closes": "Fri 25 Dec",
+          "verdict": "good",
+          "note": "Current bid. Model not stated, check it."
+        },
+        {
+          "title": "Masport Woodworker saw/planer/sander combo",
+          "url": "https://www.trademe.co.nz/a/marketplace/listing/6284097777",
+          "price": "$80",
+          "ptype": "Auction + offers",
+          "location": "Auckland City",
+          "closes": "Wed 23 Dec",
+          "verdict": "watch",
+          "note": "Buy Now $150. NZ-made, complete with stand."
+        },
+        {
+          "title": "Tooline TS250 254mm table saw, 1500W",
           "url": "https://www.trademe.co.nz/a/marketplace/listing/6279631664",
           "price": "$40",
           "ptype": "Auction + offers",
-          "location": "Rodney",
+          "location": "Hibiscus Coast",
           "closes": "Mon 21 Dec",
           "verdict": "watch",
-          "note": "Works well. Far north, closes about 4pm today."
+          "note": "Works well. Closes about 5pm today."
         },
         {
-          "title": "Old tilting saw bench",
+          "title": "Tilting saw bench",
           "url": "https://www.trademe.co.nz/a/marketplace/listing/6285001122",
           "price": "$50",
           "ptype": "Auction + offers",
           "location": "Hibiscus Coast",
           "closes": "Thu 24 Dec",
-          "verdict": "watch",
-          "note": "Sharp blade, electrically certified. No brand."
+          "verdict": "skip",
+          "note": "No brand."
         },
         {
-          "title": "Saw bench",
+          "title": "Old saw bench",
           "url": "https://www.trademe.co.nz/a/marketplace/listing/6282549204",
           "price": "$50",
           "ptype": "Auction + offers",
           "location": "Pakuranga Heights",
           "closes": "Tue 22 Dec",
-          "verdict": "watch",
-          "note": "Blade still sharp. No brand. Close to you."
+          "verdict": "skip",
+          "note": "No brand."
         }
       ]
     },
@@ -44,104 +74,84 @@
       "rule": "Used · Auckland · Buy Now or offers",
       "items": [
         {
-          "title": "Milwaukee M18 Fuel Hackzall, tool only",
-          "url": "https://www.trademe.co.nz/a/marketplace/listing/6289999034",
-          "price": "$100",
-          "ptype": "Auction + offers",
-          "location": "Auckland",
-          "closes": "Sun 27 Dec",
-          "verdict": "good",
-          "note": "New about $300+."
-        },
-        {
-          "title": "Milwaukee M18 CSX reciprocating saw, tool only",
-          "url": "https://www.trademe.co.nz/a/marketplace/listing/6289998125",
-          "price": "$100",
-          "ptype": "Auction + offers",
-          "location": "Auckland",
-          "closes": "Sun 27 Dec",
-          "verdict": "good",
-          "note": "Make an offer."
-        },
-        {
-          "title": "Milwaukee M18 CCS5S circular saw + 5Ah battery",
+          "title": "Milwaukee M18 CCS55 circular saw + 5.0Ah battery",
           "url": "https://www.trademe.co.nz/a/marketplace/listing/6288764078",
           "price": "$100",
           "ptype": "Buy Now",
-          "location": "Auckland",
+          "location": "Papakura",
           "closes": "Sat 26 Dec",
           "verdict": "good",
-          "note": "Tested. No charger mentioned."
+          "note": "Tested working. Battery alone worth about $100."
         },
         {
-          "title": "Milwaukee M18 CSX reciprocating saw, skin",
-          "url": "https://www.trademe.co.nz/a/marketplace/listing/6281994652",
-          "price": "$99",
-          "ptype": "Buy Now",
-          "location": "Auckland",
-          "closes": "Tue 22 Dec",
+          "title": "Milwaukee M18 Fuel Hackzall",
+          "url": "https://www.trademe.co.nz/a/marketplace/listing/6289999034",
+          "price": "$100",
+          "ptype": "Auction + offers",
+          "location": "Botany Downs",
+          "closes": "Sun 27 Dec",
           "verdict": "good",
-          "note": "Good condition."
+          "note": "Likely skin only."
         },
         {
-          "title": "Makita 5008MGK 210mm circular saw",
-          "url": "https://www.trademe.co.nz/a/marketplace/listing/6282602628",
+          "title": "Milwaukee M18 CSX Sawzall",
+          "url": "https://www.trademe.co.nz/a/marketplace/listing/6289998125",
+          "price": "$100",
+          "ptype": "Auction + offers",
+          "location": "Botany Downs",
+          "closes": "Sun 27 Dec",
+          "verdict": "good",
+          "note": "Likely skin only."
+        },
+        {
+          "title": "Makita 9¼\" circular saw, 1750W",
+          "url": "https://www.trademe.co.nz/a/marketplace/listing/6289268793",
+          "price": "$50",
+          "ptype": "Buy Now",
+          "location": "Warkworth",
+          "closes": "Sat 26 Dec",
+          "verdict": "good",
+          "note": "Cheap Makita, far north."
+        },
+        {
+          "title": "Makita M583 153mm circular saw",
+          "url": "https://www.trademe.co.nz/a/marketplace/listing/6289532241",
+          "price": "$40",
+          "ptype": "Buy Now",
+          "location": "Papakura",
+          "closes": "Sun 27 Dec",
+          "verdict": "good",
+          "note": "Works well."
+        },
+        {
+          "title": "Makita DSS610 18V circular saw, skin only",
+          "url": "https://www.trademe.co.nz/a/marketplace/listing/6290582877",
+          "price": "$100",
+          "ptype": "Auction + offers",
+          "location": "Auckland City",
+          "closes": "Sun 27 Dec",
+          "verdict": "good",
+          "note": "Buy Now $150. Offer around $90–100."
+        },
+        {
+          "title": "DeWalt 184mm circular saw",
+          "url": "https://www.trademe.co.nz/a/marketplace/listing/6289254392",
           "price": "$100",
           "ptype": "Buy Now",
-          "location": "Papatoetoe",
-          "closes": "Tue 22 Dec",
+          "location": "Golflands",
+          "closes": "Sat 26 Dec",
           "verdict": "good",
-          "note": "Local pick-up, corded."
-        },
-        {
-          "title": "Ryobi EMS2025SCL 255mm sliding mitre saw",
-          "url": "https://www.trademe.co.nz/a/marketplace/listing/6285256116",
-          "price": "$75",
-          "ptype": "Auction + offers",
-          "location": "North Shore",
-          "closes": "Thu 24 Dec",
-          "verdict": "good",
-          "note": "Runs and cuts. Cracked fence boss, rusty throat plate."
+          "note": "Try an offer."
         },
         {
           "title": "Ozito CMS-1621 mitre saw",
           "url": "https://www.trademe.co.nz/a/marketplace/listing/6287926757",
           "price": "$79",
           "ptype": "Buy Now",
-          "location": "Auckland",
+          "location": "Remuera",
           "closes": "Sat 26 Dec",
           "verdict": "good",
           "note": ""
-        },
-        {
-          "title": "Makita 5008B 210mm circular saw",
-          "url": "https://www.trademe.co.nz/a/marketplace/listing/6288904029",
-          "price": "$69",
-          "ptype": "Buy Now",
-          "location": "Auckland",
-          "closes": "Sat 26 Dec",
-          "verdict": "good",
-          "note": "Old, heavy, strong."
-        },
-        {
-          "title": "Ryobi RWSL1801 skill saw with laser",
-          "url": "https://www.trademe.co.nz/a/marketplace/listing/6290668967",
-          "price": "$70",
-          "ptype": "Open to offers",
-          "location": "North Shore",
-          "closes": "Sun 27 Dec",
-          "verdict": "watch",
-          "note": "Corded, with bag."
-        },
-        {
-          "title": "Bosch PSA1150 reciprocating saw",
-          "url": "https://www.trademe.co.nz/a/marketplace/listing/6282468024",
-          "price": "$90",
-          "ptype": "Buy Now",
-          "location": "Hibiscus Coast",
-          "closes": "Tue 22 Dec",
-          "verdict": "watch",
-          "note": "Corded, far north."
         },
         {
           "title": "Ryobi CSS1000 254mm mitre saw",
@@ -154,24 +164,34 @@
           "note": "No blade."
         },
         {
-          "title": "Ryobi R18CSP 18V circular saw, skin only",
+          "title": "Ozito PXCMSS-210 18V mitre saw, skin only",
+          "url": "https://www.trademe.co.nz/a/marketplace/listing/6284346474",
+          "price": "$99",
+          "ptype": "Buy Now",
+          "location": "Papakura",
+          "closes": "Wed 23 Dec",
+          "verdict": "watch",
+          "note": "Little margin."
+        },
+        {
+          "title": "Ryobi R18CSP circular saw, skin only",
           "url": "https://www.trademe.co.nz/a/marketplace/listing/6286195825",
           "price": "$99",
           "ptype": "Buy Now",
-          "location": "Auckland",
+          "location": "Remuera",
           "closes": "Thu 24 Dec",
           "verdict": "watch",
-          "note": ""
+          "note": "Little margin."
         },
         {
-          "title": "DeWalt 184mm circular saw",
-          "url": "https://www.trademe.co.nz/a/marketplace/listing/6289254392",
-          "price": "$100",
+          "title": "Hitachi FK-7 185mm circular saw",
+          "url": "https://www.trademe.co.nz/a/marketplace/listing/6289597551",
+          "price": "$65",
           "ptype": "Buy Now",
-          "location": "Golflands",
-          "closes": "Sat 26 Dec",
+          "location": "Auckland City",
+          "closes": "Sun 27 Dec",
           "verdict": "watch",
-          "note": "Corded, no model given."
+          "note": "Old, Japan-made, corded."
         }
       ]
     },
@@ -181,124 +201,134 @@
       "rule": "Used · Auckland · Buy Now or offers",
       "items": [
         {
-          "title": "Bosch UniversalDrill 18V-60 + 2.5Ah battery + charger",
-          "url": "https://www.trademe.co.nz/a/marketplace/listing/6286827460",
-          "price": "$69",
-          "ptype": "Open to offers",
-          "location": "North Shore",
-          "closes": "Fri 25 Dec",
+          "title": "DeWalt DCF787 brushless impact driver, skin only",
+          "url": "https://www.trademe.co.nz/a/marketplace/listing/6289687518",
+          "price": "$80",
+          "ptype": "Buy Now",
+          "location": "Auckland City",
+          "closes": "Sun 27 Dec",
           "verdict": "good",
-          "note": "Complete brushless kit."
+          "note": "Open to offers, try $65–70."
         },
         {
           "title": "DeWalt DCF885 impact driver + 2.0Ah battery",
           "url": "https://www.trademe.co.nz/a/marketplace/listing/6289122510",
           "price": "$99",
           "ptype": "Buy Now",
-          "location": "Auckland",
+          "location": "Papakura",
           "closes": "Sat 26 Dec",
           "verdict": "good",
           "note": "No charger mentioned."
-        },
-        {
-          "title": "Makita 1923B 82mm power planer",
-          "url": "https://www.trademe.co.nz/a/marketplace/listing/6290546023",
-          "price": "$100",
-          "ptype": "Buy Now",
-          "location": "The Gardens",
-          "closes": "Sun 27 Dec",
-          "verdict": "good",
-          "note": "Japan-made, very good. Near you."
-        },
-        {
-          "title": "Makita XRH04 18V rotary hammer, skin only",
-          "url": "https://www.trademe.co.nz/a/marketplace/listing/6289621491",
-          "price": "$90",
-          "ptype": "Buy Now",
-          "location": "Botany",
-          "closes": "Sun 27 Dec",
-          "verdict": "good",
-          "note": ""
         },
         {
           "title": "DeWalt DCD776 combi hammer drill, skin only",
           "url": "https://www.trademe.co.nz/a/marketplace/listing/6290259389",
           "price": "$89",
           "ptype": "Buy Now",
-          "location": "Auckland",
+          "location": "Auckland City",
           "closes": "Sun 27 Dec",
           "verdict": "good",
-          "note": "Second-hand dealer."
+          "note": ""
+        },
+        {
+          "title": "Makita DGA504 brushless 125mm grinder",
+          "url": "https://www.trademe.co.nz/a/marketplace/listing/6289625061",
+          "price": "$90",
+          "ptype": "Buy Now",
+          "location": "Botany Downs",
+          "closes": "Sun 27 Dec",
+          "verdict": "good",
+          "note": "Working. New skin about $250."
+        },
+        {
+          "title": "Makita XRH04 rotary hammer drill",
+          "url": "https://www.trademe.co.nz/a/marketplace/listing/6289621491",
+          "price": "$90",
+          "ptype": "Buy Now",
+          "location": "Botany Downs",
+          "closes": "Sun 27 Dec",
+          "verdict": "good",
+          "note": "Working."
+        },
+        {
+          "title": "Milwaukee M12 impact driver",
+          "url": "https://www.trademe.co.nz/a/marketplace/listing/6288104991",
+          "price": "$90",
+          "ptype": "Buy Now",
+          "location": "Auckland City",
+          "closes": "Sat 26 Dec",
+          "verdict": "good",
+          "note": "Excellent. Open to offers. Battery not mentioned."
         },
         {
           "title": "Ryobi R18DD4 drill kit + battery + charger",
           "url": "https://www.trademe.co.nz/a/marketplace/listing/6287899323",
           "price": "$89",
           "ptype": "Buy Now",
-          "location": "Auckland",
+          "location": "North Shore",
           "closes": "Sat 26 Dec",
           "verdict": "good",
-          "note": "Very good condition."
+          "note": "Complete kit."
         },
         {
           "title": "Ozito PXDDS-180 drill + 2.5Ah battery + charger",
           "url": "https://www.trademe.co.nz/a/marketplace/listing/6281977806",
           "price": "$70",
           "ptype": "Buy Now",
-          "location": "Auckland",
+          "location": "Manukau",
           "closes": "Tue 22 Dec",
           "verdict": "good",
-          "note": ""
+          "note": "Complete kit."
         },
         {
-          "title": "Hitachi DV 18DSDL impact drill + battery",
-          "url": "https://www.trademe.co.nz/a/marketplace/listing/6290677755",
+          "title": "Black+Decker BDCDC18 drill kit, 2 batteries + charger",
+          "url": "https://www.trademe.co.nz/a/marketplace/listing/6282695024",
+          "price": "$69",
+          "ptype": "Buy Now",
+          "location": "New Lynn",
+          "closes": "Wed 23 Dec",
+          "verdict": "good",
+          "note": "Complete kit."
+        },
+        {
+          "title": "Ryobi R18ID1 impact driver, skin only",
+          "url": "https://www.trademe.co.nz/a/marketplace/listing/6290524144",
           "price": "$79",
           "ptype": "Buy Now",
-          "location": "Auckland",
+          "location": "Auckland City",
           "closes": "Sun 27 Dec",
           "verdict": "watch",
-          "note": "Lights and battery gauge don't work, no charger."
-        },
-        {
-          "title": "Makita DTD152 impact driver, skin only",
-          "url": "https://www.trademe.co.nz/a/marketplace/listing/6287930271",
-          "price": "$79",
-          "ptype": "Buy Now",
-          "location": "Auckland",
-          "closes": "Sat 26 Dec",
-          "verdict": "watch",
           "note": ""
         },
         {
-          "title": "Ryobi RMT1801 18V multi-tool",
-          "url": "https://www.trademe.co.nz/a/marketplace/listing/6287697078",
-          "price": "$72",
-          "ptype": "Open to offers",
-          "location": "Parnell",
-          "closes": "Fri 25 Dec",
+          "title": "Bosch PSR 12/S drill kit, 2 NiCd batteries",
+          "url": "https://www.trademe.co.nz/a/marketplace/listing/6289513736",
+          "price": "$35",
+          "ptype": "Buy Now",
+          "location": "New Lynn",
+          "closes": "Sun 27 Dec",
           "verdict": "watch",
-          "note": "Well used, no battery mentioned."
+          "note": "Old NiCd batteries. Open to offers."
         },
         {
           "title": "Milwaukee M18 FMT multi-tool 2024, skin only",
           "url": "https://www.trademe.co.nz/a/marketplace/listing/6290784221",
           "price": "$150",
           "ptype": "Buy Now",
-          "location": "Auckland",
+          "location": "Māngere",
           "closes": "Mon 28 Dec",
           "verdict": "good",
-          "note": "Over the limit, too good to skip: new about $330, so under 50%."
+          "note": "Over the limit, too good to skip: new about $330."
         },
         {
-          "title": "DeWalt DCF809 Atomic impact driver, skin only",
-          "url": "https://www.trademe.co.nz/a/marketplace/listing/6290751288",
-          "price": "$129",
+          "title": "Milwaukee M18 Fuel ½\" hammer drill, skin only",
+          "url": "https://www.trademe.co.nz/a/marketplace/listing/6290884720",
+          "price": "$149",
           "ptype": "Buy Now",
-          "location": "Auckland",
+          "location": "Māngere",
           "closes": "Mon 28 Dec",
           "verdict": "good",
-          "note": "Over the limit, too good to skip: new about $250+."
+          "note": "Over the limit, too good to skip: new about $340."
         }
       ]
     },
@@ -308,7 +338,17 @@
       "rule": "Used · Auckland · Buy Now or offers",
       "items": [
         {
-          "title": "Stihl HSE71 electric hedge trimmer",
+          "title": "Victa Power Torque mower + catcher",
+          "url": "https://www.trademe.co.nz/a/marketplace/listing/6288371931",
+          "price": "$99",
+          "ptype": "Auction + offers",
+          "location": "North Shore",
+          "closes": "Sat 26 Dec",
+          "verdict": "good",
+          "note": "Starts easily."
+        },
+        {
+          "title": "Stihl HSA/HSE71 hedge trimmer, 60cm",
           "url": "https://www.trademe.co.nz/a/marketplace/listing/6286767951",
           "price": "$95",
           "ptype": "Buy Now",
@@ -318,57 +358,37 @@
           "note": "Goes great."
         },
         {
-          "title": "Stihl 45C petrol line trimmer",
-          "url": "https://www.trademe.co.nz/a/marketplace/listing/6289260940",
-          "price": "$100",
-          "ptype": "Buy Now",
-          "location": "Auckland City",
-          "closes": "Wed 23 Dec",
-          "verdict": "good",
-          "note": "Starts easily."
-        },
-        {
-          "title": "Victa Power Torque mower + catcher",
-          "url": "https://www.trademe.co.nz/a/marketplace/listing/6288371931",
-          "price": "$99",
-          "ptype": "Auction + offers",
-          "location": "Rodney",
-          "closes": "Sat 26 Dec",
-          "verdict": "good",
-          "note": "Starts easily."
-        },
-        {
-          "title": "Ryobi One+ 36cm battery mower",
+          "title": "Ryobi One+ 36cm cordless mower, skin only",
           "url": "https://www.trademe.co.nz/a/marketplace/listing/6289509654",
-          "price": "$85",
-          "ptype": "Open to offers",
+          "price": "$50",
+          "ptype": "Auction + offers",
           "location": "Auckland City",
           "closes": "Wed 23 Dec",
           "verdict": "good",
-          "note": "Works on one battery. Bids from $50."
+          "note": "Buy Now $85. Tested, needs a battery."
+        },
+        {
+          "title": "Ryobi One+ 30cm cylinder mower + catcher, skin",
+          "url": "https://www.trademe.co.nz/a/marketplace/listing/6286843392",
+          "price": "$90",
+          "ptype": "Auction + offers",
+          "location": "Auckland City",
+          "closes": "Fri 25 Dec",
+          "verdict": "good",
+          "note": "Buy Now $100. Tested, light blade rust."
         },
         {
           "title": "Ozito PCS-305A petrol chainsaw",
           "url": "https://www.trademe.co.nz/a/marketplace/listing/6287500031",
           "price": "$50",
           "ptype": "Auction + offers",
-          "location": "Rodney",
+          "location": "North Shore",
           "closes": "Fri 25 Dec",
           "verdict": "good",
           "note": "Good working order."
         },
         {
-          "title": "Masport 1970s push mower",
-          "url": "https://www.trademe.co.nz/a/marketplace/listing/6286520479",
-          "price": "$30",
-          "ptype": "Open to offers",
-          "location": "North Shore",
-          "closes": "Fri 25 Dec",
-          "verdict": "good",
-          "note": "Cuts like new."
-        },
-        {
-          "title": "Ryobi 25.4cc petrol weed eater",
+          "title": "Ryobi 25.4cc petrol line trimmer/edger",
           "url": "https://www.trademe.co.nz/a/marketplace/listing/6290724240",
           "price": "$100",
           "ptype": "Auction + offers",
@@ -378,24 +398,24 @@
           "note": "7 years old, good."
         },
         {
-          "title": "Ryobi R18HTR130 hedge cutter",
-          "url": "https://www.trademe.co.nz/a/marketplace/listing/6287921976",
-          "price": "$79",
+          "title": "Ryobi petrol leaf blower + bag",
+          "url": "https://www.trademe.co.nz/a/marketplace/listing/6287643145",
+          "price": "$100",
           "ptype": "Buy Now",
-          "location": "Auckland",
-          "closes": "Sat 26 Dec",
+          "location": "Mellons Bay",
+          "closes": "Fri 25 Dec",
           "verdict": "watch",
-          "note": "Battery not mentioned."
+          "note": "Hardly used. Open to offers, try $70."
         },
         {
-          "title": "Ozito 1000W electric mower",
-          "url": "https://www.trademe.co.nz/a/marketplace/listing/6285378729",
-          "price": "$99",
+          "title": "Ryobi petrol weed wacker + blower + 2 B+D drills",
+          "url": "https://www.trademe.co.nz/a/marketplace/listing/6288337736",
+          "price": "$100",
           "ptype": "Buy Now",
-          "location": "Auckland",
-          "closes": "Tue 22 Dec",
+          "location": "Auckland City",
+          "closes": "Sat 26 Dec",
           "verdict": "watch",
-          "note": "A bit dear."
+          "note": "Untested, need a tune-up. Open to offers."
         },
         {
           "title": "Ryobi petrol weedeater",
@@ -404,8 +424,48 @@
           "ptype": "Auction + offers",
           "location": "Papakura",
           "closes": "Sat 26 Dec",
-          "verdict": "skip",
+          "verdict": "watch",
           "note": "Parts or fix-up."
+        },
+        {
+          "title": "Ozito PCS-406B 41cc petrol chainsaw",
+          "url": "https://www.trademe.co.nz/a/marketplace/listing/6286298114",
+          "price": "$99",
+          "ptype": "Buy Now",
+          "location": "Henderson",
+          "closes": "Fri 25 Dec",
+          "verdict": "watch",
+          "note": "Not said if tested."
+        },
+        {
+          "title": "Metabo hedge trimmer",
+          "url": "https://www.trademe.co.nz/a/marketplace/listing/6285774619",
+          "price": "$60",
+          "ptype": "Buy Now",
+          "location": "Manukau",
+          "closes": "Thu 24 Dec",
+          "verdict": "watch",
+          "note": "Model not stated."
+        },
+        {
+          "title": "Masport 1970s push mower",
+          "url": "https://www.trademe.co.nz/a/marketplace/listing/6286520479",
+          "price": "$30",
+          "ptype": "Buy Now",
+          "location": "North Shore",
+          "closes": "Fri 25 Dec",
+          "verdict": "watch",
+          "note": "Cuts like new. Open to offers."
+        },
+        {
+          "title": "EGO 30cm brush cutter attachment",
+          "url": "https://www.trademe.co.nz/a/marketplace/listing/6290807327",
+          "price": "$150",
+          "ptype": "Buy Now",
+          "location": "Coatesville",
+          "closes": "Mon 28 Dec",
+          "verdict": "watch",
+          "note": "Over the limit, too good to skip: used 1–2 hrs, $280 new. Needs an EGO powerhead."
         }
       ]
     },
@@ -422,27 +482,47 @@
           "location": "Beachlands",
           "closes": "Sun 27 Dec",
           "verdict": "good",
-          "note": "Ask if it runs."
+          "note": ""
         },
         {
           "title": "Ryobi water blaster, 150 bar",
           "url": "https://www.trademe.co.nz/a/marketplace/listing/6286198081",
           "price": "$100",
           "ptype": "Buy Now",
-          "location": "Manukau",
+          "location": "Botany Downs",
           "closes": "Thu 24 Dec",
-          "verdict": "watch",
-          "note": "Working, no accessories listed."
+          "verdict": "good",
+          "note": "Working well. Try an offer."
         },
         {
-          "title": "Karcher 650M water blaster, for parts",
-          "url": "https://www.trademe.co.nz/a/marketplace/listing/6280783151",
-          "price": "$50",
+          "title": "Homelite HPW100 electric water blaster + spare unit",
+          "url": "https://www.trademe.co.nz/a/marketplace/listing/6288047359",
+          "price": "$39.99",
           "ptype": "Buy Now",
-          "location": "Henderson",
-          "closes": "Mon 28 Dec",
-          "verdict": "skip",
-          "note": "Parts only."
+          "location": "Papakura",
+          "closes": "Sat 26 Dec",
+          "verdict": "good",
+          "note": "Working. Spare has no hose or gun."
+        },
+        {
+          "title": "Electric water blaster with hose and gun",
+          "url": "https://www.trademe.co.nz/a/marketplace/listing/6290750529",
+          "price": "$20",
+          "ptype": "Auction + offers",
+          "location": "North Shore",
+          "closes": "Wed 23 Dec",
+          "verdict": "watch",
+          "note": "No brand or specs."
+        },
+        {
+          "title": "Bosch Aquatak 125 + hose and nozzle",
+          "url": "https://www.trademe.co.nz/a/marketplace/listing/6289365531",
+          "price": "$139",
+          "ptype": "Buy Now",
+          "location": "Manukau",
+          "closes": "Sun 27 Dec",
+          "verdict": "good",
+          "note": "Over the limit, too good to skip: new about $300, good working order."
         }
       ]
     },
